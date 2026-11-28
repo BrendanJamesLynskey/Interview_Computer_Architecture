@@ -84,6 +84,7 @@ This repository is structured as a progressive course in modern computer archite
 - **[Interview_CUDA](https://github.com/BrendanJamesLynskey/Interview_CUDA)** — GPU architecture and CUDA programming
 - **[Interview_AI_Accelerator_Architecture](https://github.com/BrendanJamesLynskey/Interview_AI_Accelerator_Architecture)** — ML accelerator design principles
 - **[Interview_Simulation](https://github.com/BrendanJamesLynskey/Interview_Simulation)** — Simulation and performance modelling: fidelity ladder, discrete-event simulation, roofline and memory-system models, PPA
+- Worked example: the BRV32P core's [CPI breakdown](https://github.com/BrendanJamesLynskey/RISCV_RV32IMC_5stage/blob/main/doc/cpi_breakdown.md): every stall cycle of a 5-stage pipeline charged to a cause, with branch-predictor and cache sweeps beside it
 
 ## Contributing
 
